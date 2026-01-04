@@ -1,0 +1,14 @@
+name: image_converter_web
+description: Convert images to 3.5x4.5 cm JPEG ≤ 299 KB (Flutter Web)
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image: ^4.0.15
+
+flutter:
+  uses-material-design: true
